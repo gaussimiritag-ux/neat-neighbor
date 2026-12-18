@@ -3,127 +3,196 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Neat Neighbor — Home cleaning in Boise, Idaho</title>
-<meta name="description" content="Home cleaning in Boise: standard cleans from $159, deep cleans from $318, move-in and move-out, and short-term rentals. Family-owned. hello@neatneighborclean.com.">
-<link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<title>Neat Neighbor Cleaning — House cleaning in Boise, Idaho</title>
+<meta name="description" content="Standard cleans from $159, deep cleans from $318, move-in and move-out, and short-term rentals across Boise. Call 208-296-5638.">
+<link rel="preload" href="fonts/d.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Inter';src:url('fonts/inter-400.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'D';src:url('fonts/d.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'B';src:url('fonts/b.woff2') format('woff2');font-weight:200 900;font-display:swap}
 :root{
---primary:#2377d2;--on-primary:#fff;--highlight:#ffdc74;--canvas:#f6f6f6;--surface:#fff;
---hairline:#eaebec;--ink:#29353c;--ink-muted:#6d767b;--ink-deep:#1b2930;
---r:12px;--r-lg:20px;
---shadow:rgba(0,0,0,.03) 0 0 0 1px,rgba(0,0,0,.04) 0 2px 4px,rgba(0,0,0,.05) 0 12px 28px;
+  --bg:#ffffff; --ink:#1f2a33; --soft:#63727e; --rule:#e3e8ec; --hard:#1f2a33;
+  --accent:#3f6f8f; --on-accent:#ffffff; --panel:#eef2f5; --panel-ink:#1f2a33;
+  --step:clamp(20px,4vw,28px);
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--canvas);color:var(--ink);font-family:'Inter',-apple-system,system-ui,Roboto,Arial,sans-serif;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'B',Georgia,serif;font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 0}
-.brand{font-size:20px;font-weight:600;letter-spacing:-.3px;text-decoration:none;color:var(--ink-deep)}
-.brand span{color:var(--ink-muted);font-weight:400}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--primary);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:14px 22px;border-radius:10px;box-shadow:rgba(35,119,210,.25) 0 6px 16px}
-.btn:hover{background:#1d68ba}
-.btn.ghost{background:#fff;color:var(--ink-deep);box-shadow:var(--shadow)}
-.hero{padding:20px 0 0}
-.hero h1{font-size:clamp(30px,4.4vw,46px);line-height:1.08;letter-spacing:-1.2px;font-weight:600;margin:0 0 18px;color:var(--ink-deep);max-width:15ch}
-.mark{background:linear-gradient(transparent 62%,var(--highlight) 62%);padding:0 2px}
-.lede{font-size:19px;color:var(--ink-muted);max-width:56ch;margin:0 0 26px}
-.meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:15px;color:var(--ink-muted);margin-bottom:26px}
-.stars{color:#e8a33d;letter-spacing:2px}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
-.sheet{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:hidden;margin-bottom:28px}
-.sheet img{width:100%;height:clamp(260px,42vw,460px);object-fit:cover}
-.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;margin-bottom:56px}
-.card{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:28px}
-.card h2{font-size:19px;font-weight:600;margin:0 0 14px;letter-spacing:-.3px}
-.card p{margin:0 0 12px;color:var(--ink-muted);font-size:16px}
-.list{list-style:none;margin:0;padding:0}
-.list li{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--hairline);font-size:16px;color:var(--ink)}
-.list li:last-child{border-bottom:0}
-.list svg{flex:0 0 20px;width:20px;height:20px;margin-top:3px;color:var(--primary)}
-.sec{padding:0 0 56px}
-.sec h2{font-size:26px;letter-spacing:-.6px;font-weight:600;margin:0 0 18px;color:var(--ink-deep)}
-.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:56px}
-.thumbs figure{margin:0;border-radius:var(--r);overflow:hidden;background:#e9efe9;aspect-ratio:4/3}
-.thumbs img{width:100%;height:100%;object-fit:cover}
-.rows{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
-.row{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--hairline);font-size:16px}
-.row svg{flex:0 0 20px;width:20px;height:20px;margin-top:3px;color:var(--primary)}
-.row b{display:block;font-weight:600;color:var(--ink-deep)}
-.row span{color:var(--ink-muted);font-size:15px}
-footer{padding:34px 0 60px;color:var(--ink-muted);font-size:14px}
-.note{margin-top:18px;padding-top:16px;border-top:1px solid var(--hairline);font-size:12.5px;max-width:70ch;color:var(--ink-muted)}
-@media(max-width:820px){
-.wrap{padding:0 20px}
-.top{flex-direction:column;align-items:flex-start;gap:14px;padding:20px 0}
-.top .btn{width:100%}
-.brand{font-size:18px}
-.grid2,.rows{grid-template-columns:1fr;gap:16px}
-.hero h1{max-width:none}
-.thumbs{grid-template-columns:1fr}
-.card{padding:22px}
-.btn{width:100%}
-.actions{gap:10px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--step)}
+h1,h2,.num,.brand,.cta{font-family:'D',system-ui,sans-serif}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--hard);flex-wrap:wrap}
+.brand{font-weight:700;font-size:19px;letter-spacing:-.3px;text-decoration:none;line-height:1.1;text-transform:none}
+.brand em{display:block;font-style:normal;font-weight:400;font-size:13px;letter-spacing:.2px;color:var(--soft);margin-top:4px;text-transform:none}
+.top-right{font-family:'D',system-ui,sans-serif;font-size:13.5px;color:var(--soft);letter-spacing:.2px}
+.top-right b{color:var(--ink);font-weight:700}
+.hero{display:grid;grid-template-columns:1fr;gap:0;align-items:stretch}
+.hero-text{padding:34px 0 26px}
+h1{font-size:clamp(33px,6vw,54px);line-height:1.03;letter-spacing:-.7px;font-weight:700;margin:0 0 26px;max-width:16ch;text-transform:none}
+.lede{font-size:19px;color:var(--soft);margin:0 0 28px;max-width:46ch}
+.call{display:block;border-top:2px solid var(--hard);padding-top:14px;text-decoration:none;max-width:420px}
+.call .lbl{display:block;font-size:15px;color:var(--soft);margin-bottom:7px;font-style:italic}
+.call .num{font-size:clamp(30px,7vw,42px);font-weight:700;letter-spacing:-1.2px;line-height:1;color:var(--ink);border-bottom:3px solid var(--accent);padding-bottom:6px;display:inline-block}
+.call:hover .num{color:var(--accent)}
+.also{font-size:15.5px;color:var(--soft);margin:14px 0 0;max-width:40ch}
+.also a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.hero-photo{display:flex;flex-direction:column;margin:0 0 0 calc(-1 * var(--step));margin-right:calc(-1 * var(--step));min-height:0}
+.hero-photo img{width:100%;flex:1 1 auto;min-height:300px;max-height:560px;object-fit:cover;object-position:50% 45%}
+.hero-photo figcaption{font-size:13px;color:var(--soft);padding:8px var(--step) 0;font-style:italic;order:2}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--hard);border-bottom:1px solid var(--rule);margin:0}
+.facts div{padding:16px 18px 16px 0;border-right:1px solid var(--rule)}
+.facts div:last-child{border-right:0;padding-right:0}
+.facts dt{font-size:14px;color:var(--soft);margin:0 0 3px;font-family:'B',Georgia,serif}
+.facts dd{margin:0;font-family:'D',system-ui,sans-serif;font-weight:700;font-size:17px;letter-spacing:-.2px;text-transform:none}
+section{padding:44px 0 0}
+h2{font-size:clamp(21px,3.2vw,26px);letter-spacing:-.2px;font-weight:600;margin:0 0 20px;text-transform:none}
+.rows{margin:0;border-top:1px solid var(--rule)}
+.rows > div{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:6px 32px;padding:15px 0;border-bottom:1px solid var(--rule)}
+.rows dt{font-family:'D',system-ui,sans-serif;font-weight:700;font-size:17.5px;letter-spacing:-.2px}
+.rows dd{margin:0;color:var(--soft);font-size:16.5px}
+.ticks{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.ticks li{display:grid;grid-template-columns:26px 1fr;gap:4px 14px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.ticks li b{grid-column:2;font-family:'D',system-ui,sans-serif;font-weight:700;font-size:17.5px}
+.ticks li span{grid-column:2;color:var(--soft);font-size:16.5px}
+.ticks li::before{content:"✓";grid-row:1/3;color:var(--accent);font-size:17px;line-height:1.4}
+.where{margin:0;border-top:1px solid var(--rule)}
+.where div{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.where dt{font-size:16px;color:var(--soft)}
+.where dd{margin:0;font-family:'D',system-ui,sans-serif;font-weight:700;font-size:17px;text-align:right}
+.close{margin:48px 0 0;background:var(--panel);color:var(--panel-ink);padding:36px var(--step)}
+.close h2{color:var(--panel-ink);margin-bottom:10px}
+.close p{margin:0 0 18px;opacity:.82;max-width:44ch}
+.close .cta{display:inline-block;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:700;font-size:clamp(22px,4.4vw,30px);letter-spacing:-.6px;padding:14px 20px;text-transform:none}
+.close .cta:hover{filter:brightness(1.08)}
+.close small{display:block;margin-top:14px;opacity:.62;font-size:14px}
+footer{padding:34px 0 96px;font-size:14px;color:var(--soft)}
+footer .fp{font-family:'D',system-ui,sans-serif;font-weight:700;color:var(--ink)}
+footer a{color:var(--ink)}
+.note{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--rule);font-size:12.5px;max-width:72ch;line-height:1.5}
+.chips{display:flex;gap:8px;margin:0 0 22px}
+.chips i{width:52px;height:14px;display:block;border:1px solid rgba(0,0,0,.12)}
+.offices{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.offices div{padding:18px 22px 18px 0;border-right:1px solid var(--rule)}
+.offices div:last-child{border-right:0;padding-left:22px}
+.offices b{display:block;font-family:'D',system-ui,sans-serif;font-size:17px;margin-bottom:4px}
+.offices span{color:var(--soft);font-size:15.5px}
+.callbar{display:none}
+@media(max-width:760px){
+  .facts{grid-template-columns:1fr;border-bottom:1px solid var(--rule)}
+  .facts div{border-right:0;border-bottom:1px solid var(--rule);padding:12px 0}
+  .facts div:last-child{border-bottom:0}
+  .rows > div{grid-template-columns:1fr;gap:3px}
+  .where div{flex-direction:column;gap:2px}
+  .where dd{text-align:left}
+  .offices{grid-template-columns:1fr}
+  .offices div{border-right:0;border-bottom:1px solid var(--rule);padding:16px 0}
+  .offices div:last-child{border-bottom:0;padding-left:0}
+  .hero-photo img{min-height:260px;max-height:360px}
+  .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--panel);border-top:1px solid var(--rule)}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;color:var(--panel-ink);text-decoration:none;font-family:'D',system-ui,sans-serif;font-weight:700;font-size:19px;letter-spacing:-.2px}
+  .callbar span{font-family:'B',Georgia,serif;font-weight:400;font-size:14px;opacity:.7}
 }
+@media(min-width:900px){
+  .hero{grid-template-columns:1.05fr .95fr}
+  .hero-text{padding:52px 44px 44px 0}
+  .hero-photo{margin-right:calc(-1 * max(var(--step), (100vw - 1120px)/2))}
+  .hero-photo img{min-height:0;max-height:640px}
+  .hero.flip{grid-template-columns:.95fr 1.05fr}
+  .hero.flip .hero-text{order:2;padding:52px 0 44px 44px}
+  .hero.flip .hero-photo{order:1;margin-right:0;margin-left:calc(-1 * max(var(--step), (100vw - 1120px)/2))}
+  .close{padding:40px 44px}
+}
+
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "name": "Neat Neighbor Cleaning Service",
+ "telephone": "+1-208-296-5638",
+ "email": "hello@neatneighborclean.com",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Boise",
+  "addressRegion": "ID",
+  "addressCountry": "US"
+ },
+ "areaServed": [
+  {
+   "@type": "City",
+   "name": "Boise"
+  }
+ ]
+}</script>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="#top">Neat Neighbor <span>Boise, Idaho</span></a>
-    <a class="btn" href="mailto:hello@neatneighborclean.com">Book a clean</a>
+    <a class="brand" href="#top">Neat Neighbor<em>Boise, Idaho</em></a>
+    <div class="top-right"><b>208-296-5638</b> &nbsp;·&nbsp; Book a clean</div>
   </header>
 
-  <section class="hero" id="top">
-    <h1>A house that is <span class="mark">already clean</span> when you get home</h1>
-    <p class="lede">Standard cleans, deep cleans, move-in and move-out, and short-term rentals across Boise. Family-owned and operated.</p>
-    <div class="meta">
-      <span>Family-owned</span><span>Standard from $159</span><span>Deep from $318</span>
+  <div class="hero" id="top">
+    <div class="hero-text">
+      <h1>A house that is already clean when you get home</h1>
+      <p class="lede">Standard cleans, deep cleans, move-in and move-out, and short-term rentals across Boise. Family-owned and operated.</p>
+      <a class="call" href="tel:+12082965638">
+        <span class="lbl">Call, or email for a quote</span>
+        <span class="num">208-296-5638</span>
+      </a>
+      <p class="also">Email <a href="mailto:hello@neatneighborclean.com?subject=Cleaning%20quote">hello@neatneighborclean.com</a> with the size of the place and the date you need.</p>
     </div>
-    <div class="actions">
-      <a class="btn" href="tel:+12082965638">Call 208-296-5638</a>
-      <a class="btn ghost" href="mailto:hello@neatneighborclean.com" target="_blank" rel="noopener">Email us</a>
-    </div>
-    <div class="sheet"><img src="img/n2.png" alt="A bathroom cleaned by Neat Neighbor in Boise"></div>
+    <figure class="hero-photo">
+      <img src="img/hero.jpg" alt="A bathroom cleaned by Neat Neighbor Cleaning in Boise, Idaho">
+      <figcaption>Neat Neighbor's own photograph, from their site.</figcaption>
+    </figure>
+  </div>
 
-  <section class="sec">
-    <div class="grid2">
-      <div class="card">
-        <h2>What we do</h2>
-        <p>Three tiers, all of them customisable: a standard clean from $159, a deep clean from $318, and move-in or move-out cleans. Short-term rentals are a regular job for us.</p>
-        <p>Tell us the size of the place and how often you want it cleaned, and you get a price and a slot.</p>
-        <a class="btn" href="mailto:hello@neatneighborclean.com" style="margin-top:6px">Email for a quote</a>
-      </div>
-      <div class="card">
-        <h2>What we cover</h2>
-        <ul class="list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 20h18M6 20V9l6-5 6 5v11"/></svg><span>Standard clean</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/></svg><span>Deep clean</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v18M5 8h14M7 8c0 4 2 6 5 6s5-2 5-6"/></svg><span>Move in / move out</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Short-term rentals</span></li>
-        </ul>
-      </div>
-    </div>
+  <dl class="facts">
+    <div><dt>Standard clean</dt><dd>From $159</dd></div>
+    <div><dt>Deep clean</dt><dd>From $318</dd></div>
+    <div><dt>Family-owned</dt><dd>And operated</dd></div>
+  </dl>
+
+  <section>
+    <h2>What we do</h2>
+    <ul class="ticks">
+      <li><b>Standard clean</b><span>From $159. The regular visit: kitchen, bathrooms, floors, dusting.</span></li>
+      <li><b>Deep clean</b><span>From $318. The first clean, or the one after a long gap.</span></li>
+      <li><b>Move in, move out</b><span>Empty places, cleaned for the handover.</span></li>
+      <li><b>Short-term rentals</b><span>Turnovers between guests, on a schedule.</span></li>
+    </ul>
   </section>
 
-  <section class="sec">
+  <section>
     <h2>Where we work</h2>
-    <p class="lede" style="margin-bottom:24px">Boise and the neighbourhoods around it. If you are not sure whether you are in range, email and ask.</p>
-    <div class="card">
-      <div class="rows">
-        <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Boise, Idaho</b><span>Family-owned and operated</span></div></div>
-        <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Standard clean from $159</b><span>Deep clean from $318</span></div></div>
-        <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><div><b>208-296-5638</b><span>Or email for a quote</span></div></div>
-        <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1L12 2Z"/></svg><div><b>Move in, move out, rentals</b><span>Tell us the date you need</span></div></div>
-      </div>
-    </div>
+    <dl class="where">
+      <div><dt>Area</dt><dd>Boise and the neighbourhoods around it</dd></div>
+      <div><dt>Standard clean</dt><dd>From $159</dd></div>
+      <div><dt>Deep clean</dt><dd>From $318</dd></div>
+      <div><dt>Phone</dt><dd>208-296-5638</dd></div>
+      <div><dt>Email</dt><dd>hello@neatneighborclean.com</dd></div>
+    </dl>
+    <p class="also" style="margin-top:18px">Tell us the size of the place and how often you want it cleaned, and you get a price and a slot.</p>
   </section>
+
+  <div class="close">
+    <h2>Tell us the size and the date.</h2>
+    <p>Family-owned and operated in Boise. Three tiers, all of them customisable.</p>
+    <a class="cta" href="tel:+12082965638">Call 208-296-5638</a>
+    <small>Call 208-296-5638 or email for a quote.</small>
+  </div>
 
   <footer>
-    <div>Neat Neighbor Cleaning Service · Boise, Idaho · <a href="tel:+12082965638" style="color:#29353c">208-296-5638</a> · <a href="mailto:hello@neatneighborclean.com" style="color:#29353c">hello@neatneighborclean.com</a></div>
+    <div class="fp">Neat Neighbor Cleaning Service · Boise, Idaho</div>
+    <div><a href="tel:+12082965638">208-296-5638</a> · <a href="mailto:hello@neatneighborclean.com">hello@neatneighborclean.com</a></div>
     <p class="note">A sample page made for Neat Neighbor, not requested by the business. Details and photographs come from their own public website, checked December 2026. Not affiliated with the business; the page comes down on request.</p>
   </footer>
+</div>
+
+<div class="callbar">
+  <a href="tel:+12082965638">Call 208-296-5638 <span>Book a clean</span></a>
 </div>
 </body>
 </html>
