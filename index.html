@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Neat Neighbor Cleaning — House cleaning in Boise, Idaho</title>
 <meta name="description" content="Standard cleans from $159, deep cleans from $318, move-in and move-out, and short-term rentals across Boise. Call 208-296-5638.">
 <link rel="preload" href="fonts/d.woff2" as="font" type="font/woff2" crossorigin>
@@ -77,6 +78,12 @@ footer a{color:var(--ink)}
 .offices div:last-child{border-right:0;padding-left:22px}
 .offices b{display:block;font-family:'D',system-ui,sans-serif;font-size:17px;margin-bottom:4px}
 .offices span{color:var(--soft);font-size:15.5px}
+.preview{background:#111111;color:#f6f5f2;font-family:'B',Georgia,serif;font-size:15px;line-height:1.45;padding:14px 18px;text-align:center;border-bottom:3px solid #f2c230}
+.preview strong{font-weight:800;letter-spacing:.1px}
+.preview span{display:block;max-width:760px;margin:0 auto}
+.art{display:block;width:100%;height:100%;flex:1 1 auto;min-height:300px;max-height:560px}
+.band{background:var(--accent);color:var(--on-accent);display:flex;gap:10px;align-items:center;justify-content:center;padding:9px 16px;text-align:center;font-family:'D',system-ui,sans-serif;font-size:13.5px;font-weight:700;letter-spacing:.2px;text-decoration:none}
+.band:hover{filter:brightness(1.05)}
 .callbar{display:none}
 @media(max-width:760px){
   .facts{grid-template-columns:1fr;border-bottom:1px solid var(--rule)}
@@ -90,7 +97,7 @@ footer a{color:var(--ink)}
   .offices div:last-child{border-bottom:0;padding-left:0}
   .hero-photo img{min-height:260px;max-height:360px}
   .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--panel);border-top:1px solid var(--rule)}
-  .callbar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;color:var(--panel-ink);text-decoration:none;font-family:'D',system-ui,sans-serif;font-weight:700;font-size:19px;letter-spacing:-.2px}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;white-space:nowrap;color:var(--panel-ink);text-decoration:none;font-family:'D',system-ui,sans-serif;font-weight:700;font-size:19px;letter-spacing:-.2px}
   .callbar span{font-family:'B',Georgia,serif;font-weight:400;font-size:14px;opacity:.7}
 }
 @media(min-width:900px){
@@ -103,6 +110,7 @@ footer a{color:var(--ink)}
   .hero.flip .hero-photo{order:1;margin-right:0;margin-left:calc(-1 * max(var(--step), (100vw - 1120px)/2))}
   .close{padding:40px 44px}
 }
+@media(max-width:400px){.callbar a{font-size:16px;gap:6px}.callbar span{font-size:11.5px}}
 
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
@@ -127,6 +135,7 @@ footer a{color:var(--ink)}
 }</script>
 </head>
 <body>
+<div class="preview" role="note"><span><strong>Unofficial design preview.</strong> This is a sample page we built, not Neat Neighbor&#8217;s website. We are not affiliated with Neat Neighbor, and the page comes down on request.</span></div>
 <div class="wrap">
   <header class="top">
     <a class="brand" href="#top">Neat Neighbor<em>Boise, Idaho</em></a>
@@ -144,8 +153,8 @@ footer a{color:var(--ink)}
       <p class="also">Email <a href="mailto:hello@neatneighborclean.com?subject=Cleaning%20quote">hello@neatneighborclean.com</a> with the size of the place and the date you need.</p>
     </div>
     <figure class="hero-photo">
-      <img src="img/hero.jpg" alt="A bathroom cleaned by Neat Neighbor Cleaning in Boise, Idaho">
-      <figcaption>Neat Neighbor's own photograph, from their site.</figcaption>
+      <svg class="art" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a clean room with window light" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="1000" fill="#eef2f5"/><rect x="0" y="0" width="800" height="560" fill="#f8fafb"/><rect x="0" y="560" width="800" height="440" fill="#dfe8ee"/><rect x="110" y="90" width="400" height="350" fill="#cfe0ea"/><rect x="110" y="90" width="400" height="350" fill="none" stroke="#ffffff" stroke-width="22"/><line x1="310" y1="90" x2="310" y2="440" stroke="#ffffff" stroke-width="18"/><line x1="110" y1="265" x2="510" y2="265" stroke="#ffffff" stroke-width="18"/><polygon points="110,440 510,440 660,560 250,560" fill="#ffffff" opacity=".7"/><line x1="-220" y1="560" x2="-902.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="-110" y1="560" x2="-671.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="0" y1="560" x2="-440.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="110" y1="560" x2="-209.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="220" y1="560" x2="22.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="330" y1="560" x2="253.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="440" y1="560" x2="484.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="550" y1="560" x2="715.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="660" y1="560" x2="946.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="770" y1="560" x2="1177.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="880" y1="560" x2="1408.0" y2="1000" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="0" y1="560" x2="800" y2="560" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="0" y1="586" x2="800" y2="586" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="0" y1="621" x2="800" y2="621" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="0" y1="668" x2="800" y2="668" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="0" y1="731" x2="800" y2="731" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="0" y1="816" x2="800" y2="816" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="0" y1="930" x2="800" y2="930" stroke="#3f6f8f" stroke-width="2.5" opacity=".3"/><line x1="0" y1="560" x2="800" y2="560" stroke="#3f6f8f" stroke-width="5" opacity=".55"/></svg>
+      <figcaption>Illustration made for this preview.</figcaption>
     </figure>
   </div>
 
@@ -192,7 +201,7 @@ footer a{color:var(--ink)}
 </div>
 
 <div class="callbar">
-  <a href="tel:+12082965638">Call 208-296-5638 <span>Book a clean</span></a>
+  <a href="tel:+12082965638">Call 208-296-5638 <span>Book a clean · sample</span></a>
 </div>
 </body>
 </html>
